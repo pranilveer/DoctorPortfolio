@@ -68,3 +68,24 @@
   color: #a5acb5;
   text-align: center;
 }
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    padding-block: 5rem;
+    gap: 3rem;
+  }
+
+  .location {
+    margin-left: 0;
+    max-width: 100%;
+  }
+
+  .quick-links ul {
+    flex-wrap: wrap;
+  }
+
+  .follow-me ul {
+    flex-wrap: wrap;
+  }
+}

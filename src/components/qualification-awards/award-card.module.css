@@ -47,3 +47,13 @@
 .award-card:hover h2 {
   color: var(--primary-color);
 }
+
+@media (max-width: 768px) {
+  .award-card {
+    max-width: 100%;
+  }
+
+  .award-card img {
+    max-width: 12rem;
+  }
+}

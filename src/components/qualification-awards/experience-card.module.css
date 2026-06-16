@@ -36,3 +36,14 @@
   line-height: 20px;
   margin-top: 1.2rem;
 }
+
+@media (max-width: 768px) {
+  .education-card {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .ed-card-left {
+    max-width: 100%;
+  }
+}

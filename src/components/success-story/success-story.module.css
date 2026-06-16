@@ -97,3 +97,32 @@
   line-height: 32px;
   margin-top: 3.2rem;
 }
+
+@media (max-width: 768px) {
+  .success-story {
+    flex-direction: column;
+    gap: 3rem;
+    padding-block: 5rem;
+  }
+
+  .story-content-heading {
+    font-size: 3.2rem;
+    line-height: 3.6rem;
+  }
+
+  .actions-button {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.6rem;
+    margin-top: 2rem;
+  }
+
+  .story-quote {
+    padding: 2rem;
+  }
+
+  .quote-text {
+    font-size: 1.8rem;
+    line-height: 2.4rem;
+  }
+}

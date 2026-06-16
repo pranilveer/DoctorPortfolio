@@ -69,3 +69,9 @@ body {
   font-family: var(--primary-font);
   background-color: var(--bg-color);
 }
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 16px;
+  }
+}

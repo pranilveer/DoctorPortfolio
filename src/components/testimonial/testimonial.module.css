@@ -82,3 +82,33 @@
   height: 100%;
   object-fit: cover;
 }
+
+@media (max-width: 768px) {
+  .testimonial {
+    padding-block: 5rem;
+  }
+
+  .testimonial-container {
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .testimonial-quote {
+    gap: 2rem;
+  }
+
+  .quote-text {
+    font-size: 2rem;
+    line-height: 2.8rem;
+  }
+
+  .quote-author-dots {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.6rem;
+  }
+
+  .testimonial-img-parent {
+    max-width: 100%;
+  }
+}

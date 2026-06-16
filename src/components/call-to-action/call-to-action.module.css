@@ -27,3 +27,25 @@
   line-height: 28px;
   margin-bottom: 3.2rem;
 }
+
+@media (max-width: 768px) {
+  .call-to-action {
+    padding-block: 5rem;
+  }
+
+  .call-to-action-container {
+    flex-direction: column;
+    gap: 3rem;
+    align-items: flex-start;
+  }
+
+  .title {
+    font-size: 2.8rem;
+    line-height: 3.6rem;
+  }
+
+  .content-desc {
+    font-size: 1.6rem;
+    line-height: 2.4rem;
+  }
+}

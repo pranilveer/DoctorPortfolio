@@ -88,3 +88,25 @@
   width: 1.2rem;
   background-color: var(--text-color-1);
 }
+
+@media (max-width: 768px) {
+  .latest-show-container {
+    padding-block: 5rem;
+    gap: 3rem;
+  }
+
+  .heading-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .content-heading {
+    font-size: 3.2rem;
+    line-height: 3.6rem;
+  }
+
+  .event-wrapper {
+    flex-direction: column;
+  }
+}

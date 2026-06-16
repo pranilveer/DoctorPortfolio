@@ -36,3 +36,9 @@
   font-size: 1.4rem;
   line-height: 20px;
 }
+
+@media (max-width: 768px) {
+  .event-card {
+    padding: 2rem;
+  }
+}

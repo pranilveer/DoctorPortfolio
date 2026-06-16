@@ -36,6 +36,7 @@
   display: flex;
   gap: 2.4rem;
   flex-wrap: wrap;
+  justify-content: center;
 }
 
 .work-history-arrow-wrapper {
@@ -59,4 +60,20 @@
 
 .work-history-arrow-wrapper button:hover {
   background-color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+  .work-history {
+    padding-block: 5rem;
+    gap: 3rem;
+  }
+
+  .history-heading {
+    font-size: 3.2rem;
+  }
+
+  .work-history-card-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
 }

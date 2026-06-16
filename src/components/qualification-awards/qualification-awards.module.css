@@ -56,3 +56,24 @@
   flex-direction: column;
   gap: 6.4rem;
 }
+
+@media (max-width: 768px) {
+  .qualification-awards {
+    padding-block: 5rem;
+  }
+
+  .qualification-heading {
+    font-size: 3.2rem;
+  }
+
+  .qualification-content {
+    flex-direction: column;
+    gap: 4rem;
+    margin-top: 3rem;
+  }
+
+  .award-card-wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
